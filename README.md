@@ -73,3 +73,8 @@ O arquivo `Hub.py` atua como porta de entrada do **Cassino DGRV**, utilizando:
 4. Escolha o número do jogo desejado no menu e divirta-se!
 
 ---
+
+## 📚 Fontes
+
+* **Logos dos jogos:** geradas com o [Patorjk ASCII Art Generator](https://patorjk.com/software/taag/).
+* **Funções de representação das cartas em ASCII:** inspiradas na discussão do Stack Exchange [Draw ASCII playing cards](https://codegolf.stackexchange.com/questions/38305/draw-ascii-playing-cards).
